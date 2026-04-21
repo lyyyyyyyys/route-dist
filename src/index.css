@@ -1,0 +1,61 @@
+/* 重置样式保持不变 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 定义明亮主题的 CSS 变量 */
+:root {
+	--bg-color: rgba(249, 249, 249, 0.2); /* 页面全局半透明 */
+	--text-color: #333;
+	--card-bg: rgba(255, 255, 255, 0.5); /* 卡片/板块半透明底色 */
+	--border-color: rgba(234, 236, 239, 0.4);
+	--code-bg: rgba(244, 246, 249, 0.6);
+  /* --bg-color: #f9f9f9;
+  --text-color: #333;
+  --card-bg: white;
+  --border-color: #eaecef;
+  --code-bg: #f4f6f9; */
+}
+
+/* 暗黑主题的 CSS 变量（覆盖） */
+.dark {
+	background-image: url("assets/dark.jpg");
+	--bg-color: rgba(26, 26, 26, 0.25);
+	--text-color: #f0f0f0;
+	--card-bg: rgba(44, 44, 44, 0.5);
+	--border-color: rgba(68, 68, 68, 0.4);
+	--code-bg: rgba(45, 45, 45, 0.6);
+
+  /* --bg-color: #1a1a1a;
+  --text-color: #f0f0f0;
+  --card-bg: #2c2c2c;
+  --border-color: #444;
+  --code-bg: #2d2d2d; */
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  background-image: url("assets/root.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 暗黑模式单独加强背景遮罩，图片变暗更舒服 */
+.dark body {
+  background-blend-mode: multiply;
+}
+
+.global-transparent {
+  background: var(--card-bg) !important;
+  backdrop-filter: blur(12px); /* 磨砂毛玻璃模糊效果 */
+  -webkit-backdrop-filter: blur(12px); /* 兼容浏览器 */
+  border: 1px solid var(--border-color) !important;
+}

@@ -1,0 +1,117 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .widget {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border: 1px solid var(--border-color);
+  }
+  
+  .widget h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #3498db;  /* 品牌色保持不变 */
+    color: var(--text-color);
+  }
+  
+  .authorInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #3498db;
+  }
+  
+  .socialLinks {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+  }
+  
+  .socialLinks a {
+    display: inline-block;
+    padding: 8px 15px;
+    background: rgba(52, 152, 219, 0.7);
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+  
+  .socialLinks a:hover {
+    background: rgba(41, 128, 185, 0.7);
+  }
+  
+  .ctaWidget {
+    background: var(--card-bg);  
+    border: 1px solid var(--border-color);
+  }
+  
+  .subscribeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .subscribeForm input {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+    background: var(--card-bg);
+    color: var(--text-color);
+  }
+  
+  .subscribeForm button {
+    padding: 10px;
+    background: rgba(230, 114, 34, 0.7);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .subscribeForm button:hover {
+    background: rgba(211, 84, 0, 0.7);
+  }
+  
+  .partners {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .partners img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--border-color);
+	opacity: 0.7;
+    border-radius: 4px;
+  }
+  
+  /* 移动端调整 */
+  @media (max-width: 768px) {
+    .sidebar {
+      gap: 15px;
+    }
+  }

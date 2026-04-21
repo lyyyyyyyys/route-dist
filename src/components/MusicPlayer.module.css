@@ -1,0 +1,38 @@
+/* 右下角固定悬浮 */
+.musicWrap {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  z-index: 9999;
+}
+
+/* 迷你音乐图标 */
+.musicIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #409eff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  box-shadow: 0 4px 12px rgba(64,158,255,0.3);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+/* 默认隐藏播放器 */
+.musicPlayer {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  width: 320px;
+  margin-bottom: 12px;
+}
+
+/* 鼠标悬浮显示播放器 */
+.musicWrap.show .musicPlayer {
+  display: block;
+}
